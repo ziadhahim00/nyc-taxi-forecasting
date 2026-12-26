@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 720" width="1160" height="720" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif"><title>Architecture</title><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8984"/></marker></defs><rect width="1160" height="720" fill="#ffffff"/><text x="40" y="44" text-anchor="start" font-size="16" font-weight="600" fill="#1a1a19">Monthly pipeline (taxi_pipeline)</text>
+<rect x="40" y="64" width="150" height="78" rx="6" fill="#f1f0ec" stroke="#c9c7c0" stroke-width="1.5"/>
+<text x="115.0" y="91.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1a1a19">NYC TLC</text>
+<text x="115.0" y="109.0" text-anchor="middle" font-size="12.5" fill="#5f5e5a">one Parquet file</text>
+<text x="115.0" y="126.0" text-anchor="middle" font-size="12.5" fill="#5f5e5a">per month</text>
+<rect x="226" y="64" width="150" height="78" rx="6" fill="#e4eefc" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="301.0" y="91.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1a1a19">Ingest</text>
+<text x="301.0" y="109.0" text-anchor="middle" font-size="12.5" fill="#5f5e5a">SHA-256, schema</text>
+<text x="301.0" y="126.0" text-anchor="middle" font-size="12.5" fill="#5f5e5a">check</text>
+<rect x="412" y="64" width="150" height="78" rx="6" fill="#e4eefc" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="487.0" y="91.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1a1a19">Clean</text>
+<text x="487.0" y="109.0" text-anchor="middle" font-size="12.5" fill="#5f5e5a">accept, or quarantine</text>
+<text x="487.0" y="126.0" text-anchor="middle" font-size="12.5" fill="#5f5e5a">with a reason</text>
+<rect x="598" y="64" width="150" height="78" rx="6" fill="#e4eefc" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="673.0" y="91.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1a1a19">Link reversals</text>
+<text x="673.0" y="109.0" text-anchor="middle" font-size="12.5" fill="#5f5e5a">one to one,</text>
+<text x="673.0" y="126.0" text-anchor="middle" font-size="12.5" fill="#5f5e5a">nothing deleted</text>
+<rect x="784" y="64" width="150" height="78" rx="6" fill="#e4eefc" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="859.0" y="91.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1a1a19">Aggregate</text>
+<text x="859.0" y="109.0" text-anchor="middle" font-size="12.5" fill="#5f5e5a">every zone and hour,</text>
+<text x="859.0" y="126.0" text-anchor="middle" font-size="12.5" fill="#5f5e5a">clock changes</text>
+<rect x="970" y="64" width="150" height="78" rx="6" fill="#ffffff" stroke="#1a1a19" stroke-width="1.5"/>
+<text x="1045.0" y="91.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1a1a19">Quality checks</text>
+<text x="1045.0" y="109.0" text-anchor="middle" font-size="12.5" fill="#5f5e5a">a failed month</text>
+<text x="1045.0" y="126.0" text-anchor="middle" font-size="12.5" fill="#5f5e5a">is not published</text>
+<path d="M190,103.0 L223,103.0" fill="none" stroke="#8a8984" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M376,103.0 L409,103.0" fill="none" stroke="#8a8984" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M562,103.0 L595,103.0" fill="none" stroke="#8a8984" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M748,103.0 L781,103.0" fill="none" stroke="#8a8984" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M934,103.0 L967,103.0" fill="none" stroke="#8a8984" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="40" y="256" text-anchor="start" font-size="16" font-weight="600" fill="#1a1a19">Parquet layers</text>
+<text x="40" y="276" text-anchor="start" font-size="12.5" font-weight="400" fill="#5f5e5a">one folder per</text>
+<text x="40" y="293" text-anchor="start" font-size="12.5" font-weight="400" fill="#5f5e5a">year and month</text>
+<rect x="226" y="232" width="150" height="66" rx="6" fill="#e2f5ee" stroke="#1a9c74" stroke-width="1.5"/>
+<text x="301.0" y="261.5" text-anchor="middle" font-size="15" font-weight="600" fill="#1a1a19">raw</text>
+<text x="301.0" y="279.5" text-anchor="middle" font-size="12.5" fill="#5f5e5a">untouched files</text>
+<rect x="412" y="232" width="150" height="66" rx="6" fill="#e2f5ee" stroke="#1a9c74" stroke-width="1.5"/>
+<text x="487.0" y="261.5" text-anchor="middle" font-size="15" font-weight="600" fill="#1a1a19">quarantine</text>
+<text x="487.0" y="279.5" text-anchor="middle" font-size="12.5" fill="#5f5e5a">rejected rows</text>
+<rect x="598" y="232" width="150" height="66" rx="6" fill="#e2f5ee" stroke="#1a9c74" stroke-width="1.5"/>
+<text x="673.0" y="261.5" text-anchor="middle" font-size="15" font-weight="600" fill="#1a1a19">trips</text>
+<text x="673.0" y="279.5" text-anchor="middle" font-size="12.5" fill="#5f5e5a">accepted rows</text>
+<rect x="784" y="232" width="150" height="66" rx="6" fill="#e2f5ee" stroke="#1a9c74" stroke-width="1.5"/>
+<text x="859.0" y="261.5" text-anchor="middle" font-size="15" font-weight="600" fill="#1a1a19">zone_hour</text>
+<text x="859.0" y="279.5" text-anchor="middle" font-size="12.5" fill="#5f5e5a">complete hourly table</text>
+<rect x="970" y="232" width="150" height="66" rx="6" fill="#e2f5ee" stroke="#1a9c74" stroke-width="1.5"/>
+<text x="1045.0" y="261.5" text-anchor="middle" font-size="15" font-weight="600" fill="#1a1a19">manifest</text>
+<text x="1045.0" y="279.5" text-anchor="middle" font-size="12.5" fill="#5f5e5a">hashes and counts</text>
+<path d="M301.0,142 L301.0,229" fill="none" stroke="#8a8984" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M1045.0,142 L1045.0,229" fill="none" stroke="#8a8984" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="776" y="172" text-anchor="middle" font-size="12.5" font-weight="400" fill="#5f5e5a">staged, checked, then swapped in</text>
+<path d="M1045.0,182 L487.0,182" fill="none" stroke="#8a8984" stroke-width="1.6"/>
+<path d="M487.0,182 L487.0,229" fill="none" stroke="#8a8984" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M673.0,182 L673.0,229" fill="none" stroke="#8a8984" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M859.0,182 L859.0,229" fill="none" stroke="#8a8984" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="40" y="372" text-anchor="start" font-size="16" font-weight="600" fill="#1a1a19">Forecasting (taxi_forecast)</text>
+<text x="620" y="372" text-anchor="start" font-size="16" font-weight="600" fill="#1a1a19">Zone analytics (taxi_zones)</text>
+<rect x="40" y="392" width="150" height="78" rx="6" fill="#e4eefc" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="115.0" y="419.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1a1a19">Features</text>
+<text x="115.0" y="437.0" text-anchor="middle" font-size="12.5" fill="#5f5e5a">calendar, lags,</text>
+<text x="115.0" y="454.0" text-anchor="middle" font-size="12.5" fill="#5f5e5a">known the day before</text>
+<rect x="220" y="392" width="150" height="78" rx="6" fill="#fdeadd" stroke="#e06a2b" stroke-width="1.5"/>
+<text x="295.0" y="419.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1a1a19">7 models</text>
+<text x="295.0" y="437.0" text-anchor="middle" font-size="12.5" fill="#5f5e5a">4 baselines, linear,</text>
+<text x="295.0" y="454.0" text-anchor="middle" font-size="12.5" fill="#5f5e5a">Poisson, GBT</text>
+<rect x="400" y="392" width="150" height="78" rx="6" fill="#e4eefc" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="475.0" y="419.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1a1a19">Rolling origin</text>
+<text x="475.0" y="437.0" text-anchor="middle" font-size="12.5" fill="#5f5e5a">retrained monthly,</text>
+<text x="475.0" y="454.0" text-anchor="middle" font-size="12.5" fill="#5f5e5a">next day scored</text>
+<rect x="620" y="392" width="150" height="78" rx="6" fill="#e4eefc" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="695.0" y="419.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1a1a19">Profiles</text>
+<text x="695.0" y="437.0" text-anchor="middle" font-size="12.5" fill="#5f5e5a">hourly shares,</text>
+<text x="695.0" y="454.0" text-anchor="middle" font-size="12.5" fill="#5f5e5a">not volume</text>
+<rect x="800" y="392" width="150" height="78" rx="6" fill="#fdeadd" stroke="#e06a2b" stroke-width="1.5"/>
+<text x="875.0" y="419.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1a1a19">K-Means</text>
+<text x="875.0" y="437.0" text-anchor="middle" font-size="12.5" fill="#5f5e5a">K = 2 to 8,</text>
+<text x="875.0" y="454.0" text-anchor="middle" font-size="12.5" fill="#5f5e5a">20 seeds each</text>
+<rect x="980" y="392" width="140" height="78" rx="6" fill="#e4eefc" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="1050.0" y="419.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1a1a19">Stability</text>
+<text x="1050.0" y="437.0" text-anchor="middle" font-size="12.5" fill="#5f5e5a">months, seasons,</text>
+<text x="1050.0" y="454.0" text-anchor="middle" font-size="12.5" fill="#5f5e5a">adjusted Rand</text>
+<path d="M190,431.0 L217,431.0" fill="none" stroke="#8a8984" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M370,431.0 L397,431.0" fill="none" stroke="#8a8984" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M770,431.0 L797,431.0" fill="none" stroke="#8a8984" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M950,431.0 L977,431.0" fill="none" stroke="#8a8984" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M859.0,298 L859.0,330 " fill="none" stroke="#8a8984" stroke-width="1.6"/>
+<path d="M859.0,330 L590,330 L590,346 L20,346 L20,431.0 L37,431.0" fill="none" stroke="#8a8984" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M859.0,330 L859.0,346 L600,346 L600,431.0 L617,431.0" fill="none" stroke="#8a8984" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="40" y="524" text-anchor="start" font-size="16" font-weight="600" fill="#1a1a19">Final evaluation (taxi_final)</text>
+<rect x="220" y="544" width="330" height="72" rx="6" fill="#ffffff" stroke="#1a1a19" stroke-width="1.5"/>
+<text x="385.0" y="576.5" text-anchor="middle" font-size="15" font-weight="600" fill="#1a1a19">Frozen protocol</text>
+<text x="385.0" y="594.5" text-anchor="middle" font-size="12.5" fill="#5f5e5a">SHA-256 of code, settings, zones and groups</text>
+<rect x="620" y="544" width="330" height="72" rx="6" fill="#fdeadd" stroke="#e06a2b" stroke-width="1.5"/>
+<text x="785.0" y="576.5" text-anchor="middle" font-size="15" font-weight="600" fill="#1a1a19">Sealed test, July to October 2026</text>
+<text x="785.0" y="594.5" text-anchor="middle" font-size="12.5" fill="#5f5e5a">errors by month, hour, zone and group, 95% intervals</text>
+<path d="M550,580 L617,580" fill="none" stroke="#8a8984" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M475,470 L475,541" fill="none" stroke="#8a8984" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M875,470 L875,541" fill="none" stroke="#8a8984" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="584" y="610" text-anchor="middle" font-size="12.5" font-weight="400" fill="#5f5e5a">opens</text>
+<rect x="40" y="668" width="16" height="16" rx="3" fill="#f1f0ec" stroke="#c9c7c0" stroke-width="1.5"/>
+<text x="64" y="681" text-anchor="start" font-size="13" font-weight="400" fill="#5f5e5a">External source</text>
+<rect x="208.0" y="668" width="16" height="16" rx="3" fill="#e4eefc" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="232.0" y="681" text-anchor="start" font-size="13" font-weight="400" fill="#5f5e5a">Processing step</text>
+<rect x="376.0" y="668" width="16" height="16" rx="3" fill="#e2f5ee" stroke="#1a9c74" stroke-width="1.5"/>
+<text x="400.0" y="681" text-anchor="start" font-size="13" font-weight="400" fill="#5f5e5a">Stored layer</text>
+<rect x="522.4" y="668" width="16" height="16" rx="3" fill="#fdeadd" stroke="#e06a2b" stroke-width="1.5"/>
+<text x="546.4" y="681" text-anchor="start" font-size="13" font-weight="400" fill="#5f5e5a">Models and results</text>
+<rect x="712.0" y="668" width="16" height="16" rx="3" fill="#ffffff" stroke="#1a1a19" stroke-width="1.5"/>
+<text x="736.0" y="681" text-anchor="start" font-size="13" font-weight="400" fill="#5f5e5a">Gate that can refuse</text></svg>

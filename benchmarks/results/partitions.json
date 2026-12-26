@@ -1,0 +1,47 @@
+{
+  "repeats": 5,
+  "rows": [
+    {
+      "variant": "one month, partition filter",
+      "median_s": 0.34,
+      "min_s": 0.3,
+      "max_s": 0.39,
+      "read_mb": 25.9,
+      "shuffle_mb": 0.0,
+      "spill_mb": 0.0,
+      "tasks": 6.0,
+      "answer": [
+        4135989,
+        668114247
+      ]
+    },
+    {
+      "variant": "one month, timestamp filter",
+      "median_s": 1.26,
+      "min_s": 1.13,
+      "max_s": 1.84,
+      "read_mb": 705.3,
+      "shuffle_mb": 0.0,
+      "spill_mb": 0.0,
+      "tasks": 13.0,
+      "answer": [
+        4135989,
+        668114247
+      ]
+    },
+    {
+      "variant": "one month, filter after a full read",
+      "median_s": 1.25,
+      "min_s": 1.13,
+      "max_s": 1.69,
+      "read_mb": 705.3,
+      "shuffle_mb": 0.0,
+      "spill_mb": 0.0,
+      "tasks": 13.0,
+      "answer": [
+        4135989,
+        668114247
+      ]
+    }
+  ]
+}

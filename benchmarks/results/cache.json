@@ -1,0 +1,99 @@
+{
+  "repeats": 5,
+  "rows": [
+    {
+      "variant": "1 reads, cache off",
+      "median_s": 0.63,
+      "min_s": 0.51,
+      "max_s": 0.7,
+      "read_mb": 48.1,
+      "shuffle_mb": 0.1,
+      "spill_mb": 0.0,
+      "tasks": 7.0,
+      "answer": [
+        269544
+      ]
+    },
+    {
+      "variant": "1 reads, cache on",
+      "median_s": 0.97,
+      "min_s": 0.79,
+      "max_s": 1.47,
+      "read_mb": 49.4,
+      "shuffle_mb": 3.1,
+      "spill_mb": 0.0,
+      "tasks": 22.0,
+      "answer": [
+        269544
+      ]
+    },
+    {
+      "variant": "2 reads, cache off",
+      "median_s": 0.95,
+      "min_s": 0.87,
+      "max_s": 1.29,
+      "read_mb": 96.3,
+      "shuffle_mb": 0.2,
+      "spill_mb": 0.0,
+      "tasks": 13.0,
+      "answer": [
+        269544,
+        181299
+      ]
+    },
+    {
+      "variant": "2 reads, cache on",
+      "median_s": 1.12,
+      "min_s": 1.05,
+      "max_s": 1.47,
+      "read_mb": 50.6,
+      "shuffle_mb": 3.1,
+      "spill_mb": 0.0,
+      "tasks": 31.0,
+      "answer": [
+        269544,
+        181299
+      ]
+    },
+    {
+      "variant": "8 reads, cache off",
+      "median_s": 3.1,
+      "min_s": 2.94,
+      "max_s": 4.26,
+      "read_mb": 385.1,
+      "shuffle_mb": 0.9,
+      "spill_mb": 0.0,
+      "tasks": 49.0,
+      "answer": [
+        269544,
+        181299,
+        119330,
+        82350,
+        58117,
+        59884,
+        132156,
+        264597
+      ]
+    },
+    {
+      "variant": "8 reads, cache on",
+      "median_s": 1.61,
+      "min_s": 1.55,
+      "max_s": 2.04,
+      "read_mb": 58.2,
+      "shuffle_mb": 3.1,
+      "spill_mb": 0.0,
+      "tasks": 85.0,
+      "answer": [
+        269544,
+        181299,
+        119330,
+        82350,
+        58117,
+        59884,
+        132156,
+        264597
+      ]
+    }
+  ]
+}

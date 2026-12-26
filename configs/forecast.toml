@@ -1,0 +1,15 @@
+# Forecasting settings. Every period ends before the sealed test months in pipeline.toml.
+
+[data]
+first = "2024-01"                       # first month of history
+last = "2026-06"                        # last month read before the final evaluation
+
+[periods]
+# Model variants are compared on the development months only, then frozen.
+development = ["2025-10", "2025-12"]
+# Rolling origin: each month is forecast by a model trained on everything before it.
+validation = ["2026-01", "2026-06"]
+# The same procedure on the sealed months, once, after the protocol is frozen.
+final = ["2026-07", "2026-10"]
+
+# Chosen on the development months: M1-interactions, M2-interactions and M3-depth7 (see reports/validation).

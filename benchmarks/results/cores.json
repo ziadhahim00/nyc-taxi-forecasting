@@ -1,0 +1,50 @@
+{
+  "repeats": 5,
+  "rows": [
+    {
+      "variant": "1 cores",
+      "median_s": 7.56,
+      "min_s": 7.14,
+      "max_s": 8.11,
+      "read_mb": 207.3,
+      "shuffle_mb": 12.4,
+      "spill_mb": 0.0,
+      "tasks": 9.0,
+      "answer": [
+        1062068,
+        41169720,
+        1239
+      ]
+    },
+    {
+      "variant": "2 cores",
+      "median_s": 3.83,
+      "min_s": 3.44,
+      "max_s": 4.22,
+      "read_mb": 207.3,
+      "shuffle_mb": 12.4,
+      "spill_mb": 0.0,
+      "tasks": 11.0,
+      "answer": [
+        1062068,
+        41169720,
+        1239
+      ]
+    },
+    {
+      "variant": "4 cores",
+      "median_s": 2.58,
+      "min_s": 2.44,
+      "max_s": 3.32,
+      "read_mb": 207.3,
+      "shuffle_mb": 12.4,
+      "spill_mb": 0.0,
+      "tasks": 15.0,
+      "answer": [
+        1062068,
+        41169720,
+        1239
+      ]
+    }
+  ]
+}

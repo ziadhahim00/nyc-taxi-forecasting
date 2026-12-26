@@ -1,0 +1,145 @@
+cluster,cluster_name,day,hour,mean_share
+0,Daytime,working day,0,0.0107713
+0,Daytime,working day,1,0.00452265
+0,Daytime,working day,2,0.00232817
+0,Daytime,working day,3,0.00170177
+0,Daytime,working day,4,0.00330252
+0,Daytime,working day,5,0.00743485
+0,Daytime,working day,6,0.0188554
+0,Daytime,working day,7,0.0424643
+0,Daytime,working day,8,0.0566709
+0,Daytime,working day,9,0.0538002
+0,Daytime,working day,10,0.0515421
+0,Daytime,working day,11,0.053044
+0,Daytime,working day,12,0.0569326
+0,Daytime,working day,13,0.0577317
+0,Daytime,working day,14,0.0626982
+0,Daytime,working day,15,0.0655432
+0,Daytime,working day,16,0.0647041
+0,Daytime,working day,17,0.0745939
+0,Daytime,working day,18,0.0770788
+0,Daytime,working day,19,0.0624141
+0,Daytime,working day,20,0.053372
+0,Daytime,working day,21,0.0503316
+0,Daytime,working day,22,0.0415643
+0,Daytime,working day,23,0.0265973
+0,Daytime,weekend,0,0.0296018
+0,Daytime,weekend,1,0.0154442
+0,Daytime,weekend,2,0.00880121
+0,Daytime,weekend,3,0.00591976
+0,Daytime,weekend,4,0.00562352
+0,Daytime,weekend,5,0.00549891
+0,Daytime,weekend,6,0.0106479
+0,Daytime,weekend,7,0.0170285
+0,Daytime,weekend,8,0.026786
+0,Daytime,weekend,9,0.0418966
+0,Daytime,weekend,10,0.0539982
+0,Daytime,weekend,11,0.0619131
+0,Daytime,weekend,12,0.0694788
+0,Daytime,weekend,13,0.0708808
+0,Daytime,weekend,14,0.0691076
+0,Daytime,weekend,15,0.0667788
+0,Daytime,weekend,16,0.0679771
+0,Daytime,weekend,17,0.0713499
+0,Daytime,weekend,18,0.0717091
+0,Daytime,weekend,19,0.0630298
+0,Daytime,weekend,20,0.0506238
+0,Daytime,weekend,21,0.044047
+0,Daytime,weekend,22,0.0393767
+0,Daytime,weekend,23,0.0324808
+1,Evening,working day,0,0.0229971
+1,Evening,working day,1,0.011601
+1,Evening,working day,2,0.00654374
+1,Evening,working day,3,0.00434778
+1,Evening,working day,4,0.00385799
+1,Evening,working day,5,0.00664795
+1,Evening,working day,6,0.0143256
+1,Evening,working day,7,0.0251626
+1,Evening,working day,8,0.0362787
+1,Evening,working day,9,0.0366479
+1,Evening,working day,10,0.0366235
+1,Evening,working day,11,0.0400778
+1,Evening,working day,12,0.0436968
+1,Evening,working day,13,0.0471477
+1,Evening,working day,14,0.0521713
+1,Evening,working day,15,0.0561391
+1,Evening,working day,16,0.061594
+1,Evening,working day,17,0.0747428
+1,Evening,working day,18,0.0824261
+1,Evening,working day,19,0.0733255
+1,Evening,working day,20,0.0690715
+1,Evening,working day,21,0.0735474
+1,Evening,working day,22,0.0693013
+1,Evening,working day,23,0.0517249
+1,Evening,weekend,0,0.0689128
+1,Evening,weekend,1,0.0519915
+1,Evening,weekend,2,0.0351249
+1,Evening,weekend,3,0.0233942
+1,Evening,weekend,4,0.0147783
+1,Evening,weekend,5,0.00623955
+1,Evening,weekend,6,0.00759475
+1,Evening,weekend,7,0.0105458
+1,Evening,weekend,8,0.0156178
+1,Evening,weekend,9,0.023894
+1,Evening,weekend,10,0.0333298
+1,Evening,weekend,11,0.0414418
+1,Evening,weekend,12,0.0477951
+1,Evening,weekend,13,0.0519473
+1,Evening,weekend,14,0.0535377
+1,Evening,weekend,15,0.0561707
+1,Evening,weekend,16,0.0602937
+1,Evening,weekend,17,0.0622872
+1,Evening,weekend,18,0.0635419
+1,Evening,weekend,19,0.0607302
+1,Evening,weekend,20,0.0531051
+1,Evening,weekend,21,0.0518502
+1,Evening,weekend,22,0.0541879
+1,Evening,weekend,23,0.0516879
+2,Late night,working day,0,0.0473978
+2,Late night,working day,1,0.0285832
+2,Late night,working day,2,0.0175802
+2,Late night,working day,3,0.0106948
+2,Late night,working day,4,0.00658565
+2,Late night,working day,5,0.0037941
+2,Late night,working day,6,0.00985023
+2,Late night,working day,7,0.0195732
+2,Late night,working day,8,0.0306947
+2,Late night,working day,9,0.0288916
+2,Late night,working day,10,0.0242163
+2,Late night,working day,11,0.0256498
+2,Late night,working day,12,0.0298464
+2,Late night,working day,13,0.0342265
+2,Late night,working day,14,0.0389247
+2,Late night,working day,15,0.0421484
+2,Late night,working day,16,0.0431147
+2,Late night,working day,17,0.0513642
+2,Late night,working day,18,0.0645691
+2,Late night,working day,19,0.0669041
+2,Late night,working day,20,0.0743522
+2,Late night,working day,21,0.0940805
+2,Late night,working day,22,0.104647
+2,Late night,working day,23,0.102311
+2,Late night,weekend,0,0.121803
+2,Late night,weekend,1,0.131122
+2,Late night,weekend,2,0.106751
+2,Late night,weekend,3,0.0646055
+2,Late night,weekend,4,0.0262924
+2,Late night,weekend,5,0.00440959
+2,Late night,weekend,6,0.0027593
+2,Late night,weekend,7,0.00332919
+2,Late night,weekend,8,0.0055868
+2,Late night,weekend,9,0.0094316
+2,Late night,weekend,10,0.0138211
+2,Late night,weekend,11,0.0182804
+2,Late night,weekend,12,0.0240284
+2,Late night,weekend,13,0.0290066
+2,Late night,weekend,14,0.0324427
+2,Late night,weekend,15,0.0358983
+2,Late night,weekend,16,0.0379717
+2,Late night,weekend,17,0.039514
+2,Late night,weekend,18,0.0426269
+2,Late night,weekend,19,0.0444698
+2,Late night,weekend,20,0.0438525
+2,Late night,weekend,21,0.0474589
+2,Late night,weekend,22,0.0536672
+2,Late night,weekend,23,0.0608718

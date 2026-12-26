@@ -1,0 +1,38 @@
+{
+  "repeats": 5,
+  "rows": [
+    {
+      "variant": "2 columns",
+      "median_s": 0.99,
+      "min_s": 0.96,
+      "max_s": 1.07,
+      "read_mb": 207.3,
+      "shuffle_mb": 0.0,
+      "spill_mb": 0.0,
+      "tasks": 7.0,
+      "answer": "read"
+    },
+    {
+      "variant": "7 columns (this pipeline)",
+      "median_s": 1.91,
+      "min_s": 1.87,
+      "max_s": 2.07,
+      "read_mb": 565.3,
+      "shuffle_mb": 0.0,
+      "spill_mb": 0.0,
+      "tasks": 7.0,
+      "answer": "read"
+    },
+    {
+      "variant": "all columns",
+      "median_s": 4.09,
+      "min_s": 4.04,
+      "max_s": 4.44,
+      "read_mb": 693.0,
+      "shuffle_mb": 0.0,
+      "spill_mb": 0.0,
+      "tasks": 8.0,
+      "answer": "read"
+    }
+  ]
+}

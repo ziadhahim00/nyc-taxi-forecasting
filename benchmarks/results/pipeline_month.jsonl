@@ -1,0 +1,4 @@
+{"month": "2026-06", "cores": 4, "persist": true, "warm_up_s": 26.8, "median_s": 17.8, "min_s": 16.6, "max_s": 19.1}
+{"month": "2026-06", "cores": 4, "persist": false, "warm_up_s": 22.4, "median_s": 17.5, "min_s": 17.2, "max_s": 18.0}
+{"month": "2026-06", "cores": 2, "persist": true, "warm_up_s": 27.0, "median_s": 20.2, "min_s": 20.1, "max_s": 20.2}
+{"month": "2026-06", "cores": 1, "persist": true, "warm_up_s": 37.6, "median_s": 25.0, "min_s": 24.7, "max_s": 25.6}

@@ -1,0 +1,45 @@
+period,kind,ari
+2024-01,month,0.532191
+2024-02,month,0.858243
+2024-03,month,0.927235
+2024-04,month,0.858243
+2024-05,month,0.728
+2024-06,month,0.822983
+2024-07,month,0.927235
+2024-08,month,0.927235
+2024-09,month,0.696095
+2024-10,month,0.637823
+2024-11,month,0.728
+2024-12,month,0.466952
+2025-01,month,0.927235
+2025-02,month,0.858243
+2025-03,month,0.927235
+2025-04,month,0.927235
+2025-05,month,0.927235
+2025-06,month,0.927235
+2025-07,month,1
+2025-08,month,1
+2025-09,month,1
+2025-10,month,1
+2025-11,month,0.927235
+2025-12,month,0.927235
+2026-01,month,1
+2026-02,month,0.927676
+2026-03,month,1
+2026-04,month,1
+2026-05,month,1
+2026-06,month,1
+2024 winter,season,0.857549
+2024 spring,season,0.927235
+2024 summer,season,0.927235
+2024 autumn,season,0.927235
+2025 winter,season,0.927235
+2025 spring,season,0.927235
+2025 summer,season,1
+2025 autumn,season,1
+2026 winter,season,1
+2026 spring,season,1
+2026 summer,season,1
+reference,method combined,0.439995
+reference,method split,0.728
+reference,method split-root,1

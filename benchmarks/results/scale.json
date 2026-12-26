@@ -1,0 +1,65 @@
+{
+  "repeats": 5,
+  "rows": [
+    {
+      "variant": "1 months",
+      "median_s": 0.62,
+      "min_s": 0.48,
+      "max_s": 1.07,
+      "read_mb": 14.9,
+      "shuffle_mb": 1.2,
+      "spill_mb": 0.0,
+      "tasks": 7.0,
+      "answer": [
+        77547,
+        2964624,
+        726
+      ]
+    },
+    {
+      "variant": "3 months",
+      "median_s": 0.89,
+      "min_s": 0.86,
+      "max_s": 1.24,
+      "read_mb": 48.1,
+      "shuffle_mb": 3.1,
+      "spill_mb": 0.0,
+      "tasks": 8.0,
+      "answer": [
+        240937,
+        9554778,
+        846
+      ]
+    },
+    {
+      "variant": "12 months",
+      "median_s": 3.12,
+      "min_s": 2.84,
+      "max_s": 3.56,
+      "read_mb": 207.3,
+      "shuffle_mb": 12.4,
+      "spill_mb": 0.0,
+      "tasks": 15.0,
+      "answer": [
+        1062068,
+        41169720,
+        1239
+      ]
+    },
+    {
+      "variant": "30 months",
+      "median_s": 7.37,
+      "min_s": 7.05,
+      "max_s": 7.5,
+      "read_mb": 575.9,
+      "shuffle_mb": 36.9,
+      "spill_mb": 0.0,
+      "tasks": 29.0,
+      "answer": [
+        3186422,
+        112728852,
+        1300
+      ]
+    }
+  ]
+}
